@@ -1,0 +1,30 @@
+# Header: name, photo, bio and links.
+# Bio paragraphs may contain HTML (e.g. <a href="...">links</a>).
+name: Chen-Yu (Oscar) Lin
+photo: assets/profile_pic.jpg
+page_title: Chen-Yu (Oscar) Lin — PhD Student, National Taiwan University
+description: >-
+  Personal website of Chen-Yu (Oscar) Lin, a PhD student at National Taiwan University
+  researching physics-informed robot learning and agentic robot systems.
+
+bio:
+  - >-
+    Hi! I am a PhD student at
+    <a href="https://www.ntu.edu.tw/english/">National Taiwan University</a>, working in the
+    <a href="https://nturll.xyz/about">NTU Robot Learning Lab</a> under the supervision of
+    <a href="https://shaohua0116.github.io/">Prof.&nbsp;Shao-Hua Sun</a>.
+    I also received my M.S. and B.S. from NTU.
+  - >-
+    My research focuses on enabling robots to learn complex behaviors through interaction
+    with the physical world. I believe robots should actively interact with their environment
+    to gather the information needed to learn effective, generalizable skills.
+
+links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=2nV_4c4AAAAJ&hl=zh-TW
+  - label: GitHub
+    url: https://github.com/TripleD0232
+  - label: X
+    url: https://x.com/triple_d_1028
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/chen-yu-lin-663b99236/

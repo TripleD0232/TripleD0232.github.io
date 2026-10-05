@@ -1,0 +1,17 @@
+    <header class="intro">
+      <div class="intro-text">
+        <h1 class="name">{{ profile.name }}</h1>
+{% for p in profile.bio %}
+        <p>{{ p }}</p>
+{% endfor %}
+        <p class="links">
+{% for l in profile.links %}
+          <a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} <span class="sep">/</span>{% endif %}
+
+{% endfor %}
+        </p>
+      </div>
+      <div class="intro-photo">
+        <img src="{{ profile.photo }}" alt="{{ profile.name }}" />
+      </div>
+    </header>

@@ -26,29 +26,4 @@ document.addEventListener('DOMContentLoaded', () => {
     // Fallback: show everything immediately
     fadeSections.forEach((section) => section.classList.add('visible'));
   }
-
-  // Active nav highlighting on scroll
-  const navLinks = document.querySelectorAll('.sidebar-nav a');
-  const sections = document.querySelectorAll('.section[id]');
-
-  if (sections.length > 0 && navLinks.length > 0) {
-    const navObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            navLinks.forEach((link) => link.classList.remove('active'));
-            const activeLink = document.querySelector(
-              `.sidebar-nav a[href="#${entry.target.id}"]`
-            );
-            if (activeLink) activeLink.classList.add('active');
-          }
-        });
-      },
-      {
-        threshold: 0.3,
-      }
-    );
-
-    sections.forEach((section) => navObserver.observe(section));
-  }
 });

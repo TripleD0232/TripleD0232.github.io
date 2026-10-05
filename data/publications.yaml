@@ -1,0 +1,28 @@
+# Newest first.
+# authors: `me: true` bolds your name; `equal: true` adds a * (equal contribution); `url` is optional.
+# media: either `video` (+ optional `poster`) or `image`, path relative to the repo root.
+- title: "PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration"
+  url: https://physcap.github.io/
+  authors:
+    - {name: Chen-Yu Lin, me: true, equal: true}
+    - {name: Jing-Wen Chen, equal: true, url: "https://joycelyn-chen.github.io/"}
+    - {name: Hsueh-En Chang}
+    - {name: Hung-An Chen}
+    - {name: Sheng-Hsun Chang}
+    - {name: Chi-Pin Huang, url: "https://jasper0314-huang.github.io/"}
+    - {name: Fu-En Yang, url: "https://fuenyang1127.github.io/"}
+    - {name: Min-Hung Chen, url: "https://minhungchen.netlify.app/"}
+    - {name: Yi-Ting Chen, url: "https://sites.google.com/site/yitingchen0524/home"}
+    - {name: Yu-Chiang Frank Wang, url: "https://vllab.ee.ntu.edu.tw/ycwang.html"}
+    - {name: Shao-Hua Sun, url: "https://shaohua0116.github.io/"}
+  venue: Robot Learning Workshop @ NeurIPS 2026
+  media:
+    video: assets/physcap_teaser.mp4
+    poster: assets/physcap_teaser.jpg
+  links:
+    - {label: project page, url: "https://physcap.github.io/"}
+    - {label: arXiv, url: "https://arxiv.org/abs/2608.21031"}
+  summary: >-
+    A physics-informed code-as-policy agent system that actively explores to infer hidden
+    physical properties (mass, stiffness) from robot proprioception, using a Planner and a
+    Prioritizer to explore only when it is worth it.

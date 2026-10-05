@@ -1,0 +1,10 @@
+{% if teaching %}
+    <section id="teaching" class="section fade-section">
+      <h2 class="section-title">Teaching</h2>
+      <ul class="plain-list">
+{% for t in teaching %}
+        <li><strong>{{ t.role }}</strong>, {{ t.institution }} — {{ t.course }} ({{ t.terms | join(", ") }})</li>
+{% endfor %}
+      </ul>
+    </section>
+{% endif %}

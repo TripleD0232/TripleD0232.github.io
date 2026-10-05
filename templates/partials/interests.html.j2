@@ -1,0 +1,14 @@
+{% if interests %}
+    <section id="research-interests" class="section fade-section">
+      <h2 class="section-title">Research Interests</h2>
+      <div class="interest-grid">
+{% for i in interests %}
+        <div class="interest-card">
+          <span class="interest-card-icon">{{ i.icon }}</span>
+          <h3>{{ i.title }}</h3>
+          <p>{{ i.desc }}</p>
+        </div>
+{% endfor %}
+      </div>
+    </section>
+{% endif %}

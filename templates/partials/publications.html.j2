@@ -1,0 +1,35 @@
+{% if publications %}
+    <section id="research" class="section fade-section">
+      <h2 class="section-title">Research</h2>
+{% for pub in publications %}
+      <div class="pub">
+        <div class="pub-media">
+{% if pub.media.video %}
+          <video src="{{ pub.media.video }}"{% if pub.media.poster %} poster="{{ pub.media.poster }}"{% endif %} autoplay muted loop playsinline></video>
+{% else %}
+          <img src="{{ pub.media.image }}" alt="{{ pub.title }}" />
+{% endif %}
+        </div>
+        <div class="pub-info">
+          <a class="pub-title" href="{{ pub.url }}">{{ pub.title }}</a>
+          <p class="pub-authors">
+            {% for a in pub.authors -%}
+            {%- if a.me %}<strong>{{ a.name }}</strong>{% elif a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.equal %}*{% endif %}{% if not loop.last %}, {% endif %}
+            {% endfor %}
+          </p>
+          <p class="pub-venue">{{ pub.venue }}</p>
+          <p class="pub-links">
+{% for l in pub.links %}
+            <a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} <span class="sep">/</span>{% endif %}
+
+{% endfor %}
+          </p>
+          {% if pub.summary %}<p class="pub-summary">{{ pub.summary }}</p>{% endif %}
+
+          {% if pub.authors | selectattr("equal") | list %}<p class="pub-note">* Equal contribution</p>{% endif %}
+
+        </div>
+      </div>
+{% endfor %}
+    </section>
+{% endif %}
