@@ -4,8 +4,8 @@
 - title: "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation"
   url: https://brian4685380.github.io/think-slow-act-fast/
   authors:
-    - {name: Shao-Xiang Yuan, equal: true}
     - {name: Yu Chan, equal: true}
+    - {name: Shao-Xiang Yuan, equal: true}
     - {name: Wen-Ai Ho, equal: true}
     - {name: Chen-Yu Lin, me: true}
     - {name: Shao-Hua Sun, url: "https://shaohua0116.github.io/"}

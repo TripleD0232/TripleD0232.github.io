@@ -4,7 +4,7 @@
     Enabling robots to infer latent physical properties, such as mass and stiffness,
     through interaction and to use them for manipulation.
 - icon: 🤖
-  title: Agentic Robot System
+  title: Agentic Robotics
   desc: >-
     Building LLM/VLM-based agent systems that plan, explore, and write code
     to solve long-horizon robot tasks.
