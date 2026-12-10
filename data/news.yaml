@@ -1,4 +1,12 @@
 # Newest first. `text` may contain HTML links.
+- date: Dec 2026
+  text: >-
+    Our team NTU RLL won <strong>Runner-up</strong> at the Taiwan Robot Conference (TRC) Hackathon 2026
+    with a low-cost mobile manipulator that learns from real and synthetic data!
+- date: Nov 2026
+  text: >-
+    Code for <a href="https://physcap.github.io/">PhysCaP</a> is released on
+    <a href="https://github.com/physcap/physcap">GitHub</a>.
 - date: Sep 2026
   text: >-
     <a href="https://physcap.github.io/">PhysCaP</a> is accepted to the

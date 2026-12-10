@@ -1,6 +1,24 @@
 # Newest first.
 # authors: `me: true` bolds your name; `equal: true` adds a * (equal contribution); `url` is optional.
 # media: either `video` (+ optional `poster`) or `image`, path relative to the repo root.
+- title: "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation"
+  url: https://brian4685380.github.io/think-slow-act-fast/
+  authors:
+    - {name: Shao-Xiang Yuan, equal: true}
+    - {name: Yu Chan, equal: true}
+    - {name: Wen-Ai Ho, equal: true}
+    - {name: Chen-Yu Lin, me: true}
+    - {name: Shao-Hua Sun, url: "https://shaohua0116.github.io/"}
+  venue: Under review at RSS 2027
+  media:
+    video: assets/tsaf_teaser.mp4
+    poster: assets/tsaf_teaser.jpg
+  links:
+    - {label: project page, url: "https://brian4685380.github.io/think-slow-act-fast/"}
+  summary: >-
+    Distills a slow frontier agent, which demonstrates tasks in a reconstructed MuJoCo simulation
+    paused while it reasons, into a 30 Hz flow-matching policy for dynamic real-robot manipulation,
+    without human demonstrations or task-specific rewards.
 - title: "PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration"
   url: https://physcap.github.io/
   authors:
@@ -15,13 +33,14 @@
     - {name: Yi-Ting Chen, url: "https://sites.google.com/site/yitingchen0524/home"}
     - {name: Yu-Chiang Frank Wang, url: "https://vllab.ee.ntu.edu.tw/ycwang.html"}
     - {name: Shao-Hua Sun, url: "https://shaohua0116.github.io/"}
-  venue: Robot Learning Workshop @ NeurIPS 2026
+  venue: Under review at ICRA 2027 · Robot Learning Workshop @ NeurIPS 2026 · Agentic Robotics Workshop @ CoRL 2026
   media:
     video: assets/physcap_teaser.mp4
     poster: assets/physcap_teaser.jpg
   links:
     - {label: project page, url: "https://physcap.github.io/"}
     - {label: arXiv, url: "https://arxiv.org/abs/2608.21031"}
+    - {label: code, url: "https://github.com/physcap/physcap"}
   summary: >-
     A physics-informed code-as-policy agent system that actively explores to infer hidden
     physical properties (mass, stiffness) from robot proprioception, using a Planner and a

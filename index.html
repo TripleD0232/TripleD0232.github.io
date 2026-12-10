@@ -25,6 +25,7 @@
         <p>Hi! I am a PhD student at <a href="https://www.ntu.edu.tw/english/" target="_blank" rel="noopener">National Taiwan University</a>, working in the <a href="https://nturll.xyz/about" target="_blank" rel="noopener">NTU Robot Learning Lab</a> under the supervision of <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Prof.&nbsp;Shao-Hua Sun</a>. I also received my M.S. and B.S. from NTU.</p>
         <p>My research focuses on enabling robots to learn complex behaviors through interaction with the physical world. I believe robots should actively interact with their environment to gather the information needed to learn effective, generalizable skills.</p>
         <p class="links">
+          <a href="assets/Chen-Yu_Lin_CV.pdf">CV</a> <span class="sep">/</span>
           <a href="https://scholar.google.com/citations?user=2nV_4c4AAAAJ&hl=zh-TW" target="_blank" rel="noopener">Google Scholar</a> <span class="sep">/</span>
           <a href="https://github.com/TripleD0232" target="_blank" rel="noopener">GitHub</a> <span class="sep">/</span>
           <a href="https://x.com/triple_d_1028" target="_blank" rel="noopener">X</a> <span class="sep">/</span>
@@ -38,6 +39,8 @@
     <section id="news" class="section fade-section">
       <h2 class="section-title">News</h2>
       <ul class="news-list">
+        <li><span class="news-date">Dec 2026</span> <span class="news-text">Our team NTU RLL won <strong>Runner-up</strong> at the Taiwan Robot Conference (TRC) Hackathon 2026 with a low-cost mobile manipulator that learns from real and synthetic data!</span></li>
+        <li><span class="news-date">Nov 2026</span> <span class="news-text">Code for <a href="https://physcap.github.io/" target="_blank" rel="noopener">PhysCaP</a> is released on <a href="https://github.com/physcap/physcap" target="_blank" rel="noopener">GitHub</a>.</span></li>
         <li><span class="news-date">Sep 2026</span> <span class="news-text"><a href="https://physcap.github.io/" target="_blank" rel="noopener">PhysCaP</a> is accepted to the <a href="http://www.robot-learning.ml/2026/" target="_blank" rel="noopener">Robot Learning Workshop</a> @ NeurIPS 2026!</span></li>
       </ul>
     </section>
@@ -62,16 +65,33 @@
       <h2 class="section-title">Research</h2>
       <div class="pub">
         <div class="pub-media">
+          <video src="assets/tsaf_teaser.mp4" poster="assets/tsaf_teaser.jpg" autoplay muted loop playsinline></video>
+        </div>
+        <div class="pub-info">
+          <a class="pub-title" href="https://brian4685380.github.io/think-slow-act-fast/">Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation</a>
+          <p class="pub-authors">
+Shao-Xiang Yuan*, Yu Chan*, Wen-Ai Ho*, <strong>Chen-Yu Lin</strong>, <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Shao-Hua Sun</a>          </p>
+          <p class="pub-venue">Under review at RSS 2027</p>
+          <p class="pub-links">
+            <a href="https://brian4685380.github.io/think-slow-act-fast/" target="_blank" rel="noopener">project page</a>
+          </p>
+<p class="pub-summary">Distills a slow frontier agent, which demonstrates tasks in a reconstructed MuJoCo simulation paused while it reasons, into a 30 Hz flow-matching policy for dynamic real-robot manipulation, without human demonstrations or task-specific rewards.</p>
+<p class="pub-note">* Equal contribution</p>
+        </div>
+      </div>
+      <div class="pub">
+        <div class="pub-media">
           <video src="assets/physcap_teaser.mp4" poster="assets/physcap_teaser.jpg" autoplay muted loop playsinline></video>
         </div>
         <div class="pub-info">
           <a class="pub-title" href="https://physcap.github.io/">PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration</a>
           <p class="pub-authors">
 <strong>Chen-Yu Lin</strong>*, <a href="https://joycelyn-chen.github.io/" target="_blank" rel="noopener">Jing-Wen Chen</a>*, Hsueh-En Chang, Hung-An Chen, Sheng-Hsun Chang, <a href="https://jasper0314-huang.github.io/" target="_blank" rel="noopener">Chi-Pin Huang</a>, <a href="https://fuenyang1127.github.io/" target="_blank" rel="noopener">Fu-En Yang</a>, <a href="https://minhungchen.netlify.app/" target="_blank" rel="noopener">Min-Hung Chen</a>, <a href="https://sites.google.com/site/yitingchen0524/home" target="_blank" rel="noopener">Yi-Ting Chen</a>, <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener">Yu-Chiang Frank Wang</a>, <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Shao-Hua Sun</a>          </p>
-          <p class="pub-venue">Robot Learning Workshop @ NeurIPS 2026</p>
+          <p class="pub-venue">Under review at ICRA 2027 · Robot Learning Workshop @ NeurIPS 2026 · Agentic Robotics Workshop @ CoRL 2026</p>
           <p class="pub-links">
             <a href="https://physcap.github.io/" target="_blank" rel="noopener">project page</a> <span class="sep">/</span>
-            <a href="https://arxiv.org/abs/2608.21031" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/abs/2608.21031" target="_blank" rel="noopener">arXiv</a> <span class="sep">/</span>
+            <a href="https://github.com/physcap/physcap" target="_blank" rel="noopener">code</a>
           </p>
 <p class="pub-summary">A physics-informed code-as-policy agent system that actively explores to infer hidden physical properties (mass, stiffness) from robot proprioception, using a Planner and a Prioritizer to explore only when it is worth it.</p>
 <p class="pub-note">* Equal contribution</p>
@@ -82,7 +102,7 @@
     <section id="service" class="section fade-section">
       <h2 class="section-title">Service</h2>
       <ul class="plain-list">
-        <li>Reviewer: CoRL 2026</li>
+        <li>Reviewer: ICLR 2027, ICRA 2027, CoRL 2026</li>
       </ul>
     </section>
 
