@@ -22,7 +22,21 @@
 </head>
 
 <body>
-  <button class="theme-toggle" type="button" aria-label="Toggle night mode" title="Toggle night mode"></button>
+  <button class="theme-toggle" type="button" aria-label="Toggle night mode" title="Toggle night mode">
+    <!-- Drawn as SVG so the icons look the same on every device (phones otherwise show colour emoji) -->
+    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M15.5 3.2a9 9 0 1 0 5.3 13.6A7.5 7.5 0 0 1 15.5 3.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+    </svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="4.2" fill="currentColor"/>
+      <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <line x1="12" y1="2.2" x2="12" y2="4.8"/><line x1="12" y1="19.2" x2="12" y2="21.8"/>
+        <line x1="2.2" y1="12" x2="4.8" y2="12"/><line x1="19.2" y1="12" x2="21.8" y2="12"/>
+        <line x1="5.1" y1="5.1" x2="6.9" y2="6.9"/><line x1="17.1" y1="17.1" x2="18.9" y2="18.9"/>
+        <line x1="5.1" y1="18.9" x2="6.9" y2="17.1"/><line x1="17.1" y1="6.9" x2="18.9" y2="5.1"/>
+      </g>
+    </svg>
+  </button>
   <main class="page">
     <header class="intro">
       <div class="intro-text">
