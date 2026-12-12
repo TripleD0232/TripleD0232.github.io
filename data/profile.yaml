@@ -13,11 +13,13 @@ bio:
     <a href="https://www.ntu.edu.tw/english/">National Taiwan University</a>, working in the
     <a href="https://nturll.xyz/about">NTU Robot Learning Lab</a>, advised by
     <a href="https://shaohua0116.github.io/">Prof.&nbsp;Shao-Hua Sun</a>.
-    I also received my M.S. and B.S. from NTU.
   - >-
     My research focuses on enabling robots to learn complex behaviors through interaction
     with the physical world. I believe robots should actively interact with their environment
     to gather the information needed to learn effective, generalizable skills.
+  - >-
+    Before my PhD, I completed my master's under Prof.&nbsp;Sun and received my B.S. in
+    Electrical Engineering from NTU.
 
 # Email button: the address is stored reversed and in two parts so it never appears whole
 # in the HTML; script.js assembles it when the button is used. (user/domain, each reversed)
