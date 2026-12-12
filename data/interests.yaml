@@ -1,8 +1,8 @@
 - icon: 🔬
   title: Physics-Informed Robot Learning
   desc: >-
-    Enabling robots to infer latent physical properties, such as mass and stiffness,
-    through interaction and to use them for manipulation.
+    Enabling robots to infer latent physical properties through interaction and to use
+    them for manipulation.
 - icon: 🤖
   title: Agentic Robotics
   desc: >-
