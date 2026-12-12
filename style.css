@@ -327,8 +327,12 @@ strong {
 
   .intro {
     flex-direction: column-reverse;
-    text-align: center;
+    text-align: left;
     gap: var(--space-lg);
+  }
+
+  .intro .name {
+    text-align: center;   /* name stays centred under the photo; the bio is left-aligned */
   }
 
   .intro-photo {
@@ -386,7 +390,7 @@ strong {
 }
 
 .theme-toggle {
-  position: fixed;
+  position: absolute;   /* stays at the top of the page and scrolls away with it */
   top: var(--space-md);
   right: var(--space-md);
   z-index: 10;
