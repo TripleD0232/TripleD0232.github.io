@@ -27,3 +27,19 @@ document.addEventListener('DOMContentLoaded', () => {
     fadeSections.forEach((section) => section.classList.add('visible'));
   }
 });
+
+/**
+ * Email button: assemble the address only when the visitor uses the link,
+ * so the full address never appears in the page source.
+ */
+document.addEventListener('DOMContentLoaded', () => {
+  const reverse = (s) => s.split('').reverse().join('');
+  document.querySelectorAll('.email-link').forEach((link) => {
+    const address = () => reverse(link.dataset.u) + '\u0040' + reverse(link.dataset.d);
+    const arm = () => { link.href = 'mailto:' + address(); };
+    // Set the real href on hover/focus so "copy email address" also works.
+    link.addEventListener('mouseenter', arm);
+    link.addEventListener('focus', arm);
+    link.addEventListener('click', arm);
+  });
+});

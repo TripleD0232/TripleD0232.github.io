@@ -6,6 +6,9 @@
 {% endfor %}
         <p class="links">
 {% for l in profile.links %}
+{% if loop.index0 == 1 and profile.email %}
+          <a href="#" class="email-link" data-u="{{ profile.email.user }}" data-d="{{ profile.email.domain }}">Email</a> <span class="sep">/</span>
+{% endif %}
           <a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} <span class="sep">/</span>{% endif %}
 
 {% endfor %}

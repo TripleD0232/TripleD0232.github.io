@@ -19,6 +19,10 @@ bio:
     with the physical world. I believe robots should actively interact with their environment
     to gather the information needed to learn effective, generalizable skills.
 
+# Email button: the address is stored reversed and in two parts so it never appears whole
+# in the HTML; script.js assembles it when the button is used. (user/domain, each reversed)
+email: {user: "2320nil.racso", domain: "moc.liamg"}
+
 links:
   - label: CV
     url: assets/Chen-Yu_Lin_CV.pdf
