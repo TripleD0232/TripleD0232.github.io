@@ -352,3 +352,68 @@ strong {
     flex-basis: auto;
   }
 }
+
+/* ============================================
+   Night mode
+   Follows the system setting; the toggle button stores an override in localStorage.
+   ============================================ */
+:root[data-theme="dark"] {
+  --bg-primary: #16181c;
+  --bg-secondary: #1f2228;
+  --accent: #98cae3;
+  --accent-hover: #b3d7ea;
+  --text-primary: #f5f6f8;
+  --text-secondary: #dcdfe4;
+  --text-muted: #b0b5bd;
+  --border-subtle: #2a2e35;
+  --border-card: #333842;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-primary: #16181c;
+    --bg-secondary: #1f2228;
+    --accent: #98cae3;
+    --accent-hover: #b3d7ea;
+    --text-primary: #f5f6f8;
+    --text-secondary: #dcdfe4;
+    --text-muted: #b0b5bd;
+    --border-subtle: #2a2e35;
+    --border-card: #333842;
+    color-scheme: dark;
+  }
+}
+
+.theme-toggle {
+  position: fixed;
+  top: var(--space-md);
+  right: var(--space-md);
+  z-index: 10;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: 1px solid var(--border-card);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  transform: scale(1.06);
+}
+
+.theme-toggle::before { content: "\263E"; }                 /* moon: switch to night */
+:root[data-theme="dark"] .theme-toggle::before { content: "\2600"; }   /* sun: switch to day */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle::before { content: "\2600"; }
+}
+
+body {
+  transition: background-color var(--transition-base), color var(--transition-base);
+}
+

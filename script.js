@@ -43,3 +43,20 @@ document.addEventListener('DOMContentLoaded', () => {
     link.addEventListener('click', arm);
   });
 });
+
+/**
+ * Night mode toggle: flips between light and dark and remembers the choice.
+ */
+document.addEventListener('DOMContentLoaded', () => {
+  const button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  const root = document.documentElement;
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : systemDark.matches;
+  button.addEventListener('click', () => {
+    const next = isDark() ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+});
+

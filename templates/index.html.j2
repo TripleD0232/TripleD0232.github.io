@@ -15,9 +15,14 @@
     rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
+  <script>
+    // Night mode: apply a saved choice before the page paints. Without one, the site follows the system setting.
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 
 <body>
+  <button class="theme-toggle" type="button" aria-label="Toggle night mode" title="Toggle night mode"></button>
   <main class="page">
 {% include "partials/header.html.j2" %}
 

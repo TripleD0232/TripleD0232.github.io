@@ -15,14 +15,19 @@
     rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
+  <script>
+    // Night mode: apply a saved choice before the page paints. Without one, the site follows the system setting.
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 
 <body>
+  <button class="theme-toggle" type="button" aria-label="Toggle night mode" title="Toggle night mode"></button>
   <main class="page">
     <header class="intro">
       <div class="intro-text">
         <h1 class="name">Chen-Yu (Oscar) Lin</h1>
-        <p>Hi! I am a PhD student at <a href="https://www.ntu.edu.tw/english/" target="_blank" rel="noopener">National Taiwan University</a>, working in the <a href="https://nturll.xyz/about" target="_blank" rel="noopener">NTU Robot Learning Lab</a>, advised by <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Prof.&nbsp;Shao-Hua Sun</a>.</p>
+        <p>Hi! I am a PhD student in the <a href="https://nturll.xyz/about" target="_blank" rel="noopener">NTU Robot Learning Lab</a> at <a href="https://www.ntu.edu.tw/english/" target="_blank" rel="noopener">National Taiwan University</a>, advised by <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Prof.&nbsp;Shao-Hua Sun</a>.</p>
         <p>My research focuses on enabling robots to learn complex behaviors through interaction with the physical world. I believe robots should actively interact with their environment to gather the information needed to learn effective, generalizable skills.</p>
         <p>Before my PhD, I completed my master's under Prof.&nbsp;Sun and received my B.S. in Electrical Engineering from NTU.</p>
         <p class="links">
