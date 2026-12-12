@@ -9,7 +9,7 @@
     - {name: Wen-Ai Ho, equal: true}
     - {name: Chen-Yu Lin, me: true}
     - {name: Shao-Hua Sun, url: "https://shaohua0116.github.io/"}
-  venue: Under review at RSS 2027
+  venue: Under review
   media:
     video: assets/tsaf_teaser.mp4
     poster: assets/tsaf_teaser.jpg
@@ -33,7 +33,7 @@
     - {name: Yi-Ting Chen, url: "https://sites.google.com/site/yitingchen0524/home"}
     - {name: Yu-Chiang Frank Wang, url: "https://vllab.ee.ntu.edu.tw/ycwang.html"}
     - {name: Shao-Hua Sun, url: "https://shaohua0116.github.io/"}
-  venue: Under review at ICRA 2027 · Robot Learning Workshop @ NeurIPS 2026 · Agentic Robotics Workshop @ CoRL 2026
+  venue: arXiv preprint · Robot Learning Workshop @ NeurIPS 2026 · Agentic Robotics Workshop @ CoRL 2026
   media:
     video: assets/physcap_teaser.mp4
     poster: assets/physcap_teaser.jpg
