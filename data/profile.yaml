@@ -5,20 +5,20 @@ photo: assets/profile_pic.jpg
 page_title: Chen-Yu Lin
 description: >-
   Personal website of Chen-Yu (Oscar) Lin, a PhD student at National Taiwan University
-  researching physics-informed robot learning and agentic robotics.
+  researching physics-grounded robot learning and agentic robotics.
 
 bio:
   - >-
     Hi! I am a PhD student in the
     <a href="https://nturll.xyz/about">NTU Robot Learning Lab</a> at
     <a href="https://www.ntu.edu.tw/english/">National Taiwan University</a>, advised by
-    <a href="https://shaohua0116.github.io/">Prof.&nbsp;Shao-Hua Sun</a>.
+    <a href="https://shaohua0116.github.io/">Shao-Hua Sun</a>.
   - >-
     My research focuses on enabling robots to understand the physical world through
     interaction. I believe robots should actively explore their environment to gather the
     information needed to act effectively in new situations.
   - >-
-    Before my PhD, I completed my master's under Prof.&nbsp;Sun and received my B.S. in
+    Before my PhD, I completed my master's also under Shao-Hua Sun and received my B.S. in
     Electrical Engineering from NTU.
 
 # Email button: the address is stored reversed and in two parts so it never appears whole
