@@ -3,7 +3,7 @@
 # `advising: true` adds a † (equal advising); `url` is optional.
 # media: either `video` (+ optional `poster`) or `image`, path relative to the repo root.
 - title: "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation"
-  url: https://brian4685380.github.io/think-slow-act-fast/
+  url: https://think-slow-act-fast.github.io/
   authors:
     - {name: Yu Chan, equal: true}
     - {name: Shao-Xiang Yuan, equal: true}
@@ -12,10 +12,10 @@
     - {name: Shao-Hua Sun, advising: true, url: "https://shaohua0116.github.io/"}
   venue: Under review
   media:
-    video: assets/tsaf_teaser.mp4
-    poster: assets/tsaf_teaser.jpg
+    video: assets/tsaf_real.mp4
+    poster: assets/tsaf_real.jpg
   links:
-    - {label: project page, url: "https://brian4685380.github.io/think-slow-act-fast/"}
+    - {label: project page, url: "https://think-slow-act-fast.github.io/"}
   summary: >-
     Distills a slow frontier agent, which demonstrates tasks in a reconstructed MuJoCo simulation
     paused while it reasons, into a 30 Hz flow-matching policy for dynamic real-robot manipulation,

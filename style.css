@@ -34,7 +34,7 @@
   --space-3xl: 4rem;
 
   /* Layout */
-  --content-max-width: 50rem;
+  --content-max-width: 62rem;
   --radius-sm: 0.5rem;
 
   /* Transitions */
@@ -302,6 +302,8 @@ strong {
 .pub-media video,
 .pub-media img {
   width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
   border-radius: var(--radius-sm);
   display: block;
 }
@@ -326,6 +328,22 @@ strong {
   color: var(--text-secondary);
 }
 
+/* Author list: my name always in the accent colour and underlined;
+   other linked authors look like plain text until hovered. */
+.pub-authors .author-me {
+  color: var(--accent);
+  border-bottom: 1px solid currentColor;
+}
+
+.pub-authors a {
+  color: inherit;
+}
+
+.pub-authors a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
 .pub-venue {
   font-style: italic;
   color: var(--text-secondary);
@@ -333,6 +351,45 @@ strong {
 
 .pub-summary {
   color: var(--text-secondary);
+}
+
+/* "Details ›" toggle for each paper's description (closed by default) */
+.pub-details {
+  margin-top: var(--space-xs);
+}
+
+.pub-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  list-style: none;
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.pub-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.pub-details summary::after {
+  content: '›';
+  font-size: 1.1em;
+  line-height: 1;
+  transition: transform var(--transition-fast);
+}
+
+.pub-details[open] summary::after {
+  transform: rotate(90deg);
+}
+
+.pub-details summary:hover {
+  color: var(--accent);
+}
+
+.pub-details .pub-summary {
+  margin-top: var(--space-xs);
 }
 
 .pub-note {

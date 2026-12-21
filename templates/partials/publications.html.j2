@@ -19,7 +19,7 @@
           <a class="pub-title" href="{{ pub.url }}">{{ pub.title }}</a>
           <p class="pub-authors">
             {% for a in pub.authors -%}
-            {%- if a.me %}<strong>{{ a.name }}</strong>{% elif a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.equal %}*{% endif %}{% if a.advising %}†{% endif %}{% if not loop.last %}, {% endif %}
+            {%- if a.me %}<span class="author-me">{{ a.name }}</span>{% elif a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.equal %}*{% endif %}{% if a.advising %}†{% endif %}{% if not loop.last %}, {% endif %}
             {% endfor %}
           </p>
           <p class="pub-venue">{{ pub.venue }}</p>
@@ -29,7 +29,12 @@
 
 {% endfor %}
           </p>
-          {% if pub.summary %}<p class="pub-summary">{{ pub.summary }}</p>{% endif %}
+{% if pub.summary %}
+          <details class="pub-details">
+            <summary>Details</summary>
+            <p class="pub-summary">{{ pub.summary }}</p>
+          </details>
+{% endif %}
 
         </div>
       </div>

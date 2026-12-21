@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Roboto+Slab:wght@400;700&display=swap"
     rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=9229501134" />
+  <link rel="stylesheet" href="style.css?v=36d0b440bf" />
   <script>
     // Night mode: apply a saved choice before the page paints. Without one, the site follows the system setting.
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -86,17 +86,21 @@
       <p class="pub-legend">* Equal contribution&emsp;† Equal advising</p>
       <div class="pub">
         <div class="pub-media">
-          <video src="assets/tsaf_teaser.mp4" poster="assets/tsaf_teaser.jpg" autoplay muted loop playsinline></video>
+          <video src="assets/tsaf_real.mp4" poster="assets/tsaf_real.jpg" autoplay muted loop playsinline></video>
         </div>
         <div class="pub-info">
-          <a class="pub-title" href="https://brian4685380.github.io/think-slow-act-fast/">Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation</a>
+          <a class="pub-title" href="https://think-slow-act-fast.github.io/">Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation</a>
           <p class="pub-authors">
-Yu Chan*, Shao-Xiang Yuan*, Wen-Ai Ho*, <strong>Chen-Yu Lin</strong>†, <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Shao-Hua Sun</a>†          </p>
+Yu Chan*, Shao-Xiang Yuan*, Wen-Ai Ho*, <span class="author-me">Chen-Yu Lin</span>†, <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Shao-Hua Sun</a>†          </p>
           <p class="pub-venue">Under review</p>
           <p class="pub-links">
-            <a href="https://brian4685380.github.io/think-slow-act-fast/" target="_blank" rel="noopener">project page</a>
+            <a href="https://think-slow-act-fast.github.io/" target="_blank" rel="noopener">project page</a>
           </p>
-<p class="pub-summary">Distills a slow frontier agent, which demonstrates tasks in a reconstructed MuJoCo simulation paused while it reasons, into a 30 Hz flow-matching policy for dynamic real-robot manipulation, without human demonstrations or task-specific rewards.</p>
+          <details class="pub-details">
+            <summary>Details</summary>
+            <p class="pub-summary">Distills a slow frontier agent, which demonstrates tasks in a reconstructed MuJoCo simulation paused while it reasons, into a 30 Hz flow-matching policy for dynamic real-robot manipulation, without human demonstrations or task-specific rewards.</p>
+          </details>
+
         </div>
       </div>
       <div class="pub">
@@ -106,14 +110,18 @@ Yu Chan*, Shao-Xiang Yuan*, Wen-Ai Ho*, <strong>Chen-Yu Lin</strong>†, <a href
         <div class="pub-info">
           <a class="pub-title" href="https://physcap.github.io/">PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration</a>
           <p class="pub-authors">
-<strong>Chen-Yu Lin</strong>*, <a href="https://joycelyn-chen.github.io/" target="_blank" rel="noopener">Jing-Wen Chen</a>*, Hsueh-En Chang, Hung-An Chen, Sheng-Hsun Chang, <a href="https://jasper0314-huang.github.io/" target="_blank" rel="noopener">Chi-Pin Huang</a>, <a href="https://fuenyang1127.github.io/" target="_blank" rel="noopener">Fu-En Yang</a>, <a href="https://minhungchen.netlify.app/" target="_blank" rel="noopener">Min-Hung Chen</a>, <a href="https://sites.google.com/site/yitingchen0524/home" target="_blank" rel="noopener">Yi-Ting Chen</a>, <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener">Yu-Chiang Frank Wang</a>, <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Shao-Hua Sun</a>          </p>
+<span class="author-me">Chen-Yu Lin</span>*, <a href="https://joycelyn-chen.github.io/" target="_blank" rel="noopener">Jing-Wen Chen</a>*, Hsueh-En Chang, Hung-An Chen, Sheng-Hsun Chang, <a href="https://jasper0314-huang.github.io/" target="_blank" rel="noopener">Chi-Pin Huang</a>, <a href="https://fuenyang1127.github.io/" target="_blank" rel="noopener">Fu-En Yang</a>, <a href="https://minhungchen.netlify.app/" target="_blank" rel="noopener">Min-Hung Chen</a>, <a href="https://sites.google.com/site/yitingchen0524/home" target="_blank" rel="noopener">Yi-Ting Chen</a>, <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener">Yu-Chiang Frank Wang</a>, <a href="https://shaohua0116.github.io/" target="_blank" rel="noopener">Shao-Hua Sun</a>          </p>
           <p class="pub-venue">arXiv preprint · Robot Learning Workshop @ NeurIPS 2026 · Agentic Robotics Workshop @ CoRL 2026</p>
           <p class="pub-links">
             <a href="https://physcap.github.io/" target="_blank" rel="noopener">project page</a> <span class="sep">/</span>
             <a href="https://arxiv.org/abs/2608.21031" target="_blank" rel="noopener">arXiv</a> <span class="sep">/</span>
             <a href="https://github.com/physcap/physcap" target="_blank" rel="noopener">code</a>
           </p>
-<p class="pub-summary">A physics-informed code-as-policy agent system that actively explores to infer hidden physical properties (mass, stiffness) from robot proprioception, using a Planner and a Prioritizer to explore only when it is worth it.</p>
+          <details class="pub-details">
+            <summary>Details</summary>
+            <p class="pub-summary">A physics-informed code-as-policy agent system that actively explores to infer hidden physical properties (mass, stiffness) from robot proprioception, using a Planner and a Prioritizer to explore only when it is worth it.</p>
+          </details>
+
         </div>
       </div>
     </section>
