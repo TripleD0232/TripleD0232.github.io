@@ -25,14 +25,21 @@ bio:
 # in the HTML; script.js assembles it when the button is used. (user/domain, each reversed)
 email: {user: "2320nil.racso", domain: "moc.liamg"}
 
+# Header link buttons. icon: one of cv, scholar, github, linkedin, x
+# (drawn in templates/partials/icons.html.j2); leave it out for no icon.
 links:
   - label: CV
+    icon: cv
     url: assets/Chen-Yu_Lin_CV.pdf
   - label: Google Scholar
+    icon: scholar
     url: https://scholar.google.com/citations?user=2nV_4c4AAAAJ&hl=zh-TW
   - label: GitHub
+    icon: github
     url: https://github.com/TripleD0232
   - label: LinkedIn
+    icon: linkedin
     url: https://www.linkedin.com/in/chen-yu-lin-663b99236/
   - label: X
+    icon: x
     url: https://x.com/triple_d_1028

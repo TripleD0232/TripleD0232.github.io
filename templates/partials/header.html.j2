@@ -1,3 +1,4 @@
+{% from "partials/icons.html.j2" import icon %}
     <header class="intro">
       <div class="intro-text">
         <h1 class="name">{{ profile.name }}</h1>
@@ -5,12 +6,11 @@
         <p>{{ p }}</p>
 {% endfor %}
         <p class="links">
-{% for l in profile.links %}
-{% if loop.first and profile.email %}
-          <a href="#" class="email-link" data-u="{{ profile.email.user }}" data-d="{{ profile.email.domain }}">Email</a> <span class="sep">/</span>
+{% if profile.email %}
+          <a href="#" class="lk email-link" data-u="{{ profile.email.user }}" data-d="{{ profile.email.domain }}"><span class="lk-icon">{{ icon('email') }}</span>Email</a>
 {% endif %}
-          <a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} <span class="sep">/</span>{% endif %}
-
+{% for l in profile.links %}
+          <a href="{{ l.url }}" class="lk">{% if l.icon %}<span class="lk-icon">{{ icon(l.icon) }}</span>{% endif %}{{ l.label }}</a>
 {% endfor %}
         </p>
       </div>
