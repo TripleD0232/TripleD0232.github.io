@@ -1,6 +1,11 @@
 {% if publications %}
     <section id="research" class="section fade-section">
       <h2 class="section-title">Publications</h2>
+{% set marks = namespace(equal=false, advising=false) %}
+{% for pub in publications %}{% for a in pub.authors %}{% if a.equal %}{% set marks.equal = true %}{% endif %}{% if a.advising %}{% set marks.advising = true %}{% endif %}{% endfor %}{% endfor %}
+{% if marks.equal or marks.advising %}
+      <p class="pub-legend">{% if marks.equal %}* Equal contribution{% endif %}{% if marks.equal and marks.advising %}&emsp;{% endif %}{% if marks.advising %}† Equal advising{% endif %}</p>
+{% endif %}
 {% for pub in publications %}
       <div class="pub">
         <div class="pub-media">
@@ -14,7 +19,7 @@
           <a class="pub-title" href="{{ pub.url }}">{{ pub.title }}</a>
           <p class="pub-authors">
             {% for a in pub.authors -%}
-            {%- if a.me %}<strong>{{ a.name }}</strong>{% elif a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.equal %}*{% endif %}{% if not loop.last %}, {% endif %}
+            {%- if a.me %}<strong>{{ a.name }}</strong>{% elif a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.equal %}*{% endif %}{% if a.advising %}†{% endif %}{% if not loop.last %}, {% endif %}
             {% endfor %}
           </p>
           <p class="pub-venue">{{ pub.venue }}</p>

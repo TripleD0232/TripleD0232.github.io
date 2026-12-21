@@ -282,6 +282,13 @@ strong {
 /* ============================================
    Publications
    ============================================ */
+.pub-legend {
+  margin-top: calc(-1 * var(--space-sm));
+  margin-bottom: var(--space-lg);
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
 .pub {
   display: flex;
   gap: var(--space-lg);

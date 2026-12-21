@@ -1,5 +1,6 @@
 # Newest first.
-# authors: `me: true` bolds your name; `equal: true` adds a * (equal contribution); `url` is optional.
+# authors: `me: true` bolds your name; `equal: true` adds a * (equal contribution);
+# `advising: true` adds a † (equal advising); `url` is optional.
 # media: either `video` (+ optional `poster`) or `image`, path relative to the repo root.
 - title: "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation"
   url: https://brian4685380.github.io/think-slow-act-fast/
@@ -7,8 +8,8 @@
     - {name: Yu Chan, equal: true}
     - {name: Shao-Xiang Yuan, equal: true}
     - {name: Wen-Ai Ho, equal: true}
-    - {name: Chen-Yu Lin, me: true}
-    - {name: Shao-Hua Sun, url: "https://shaohua0116.github.io/"}
+    - {name: Chen-Yu Lin, me: true, advising: true}
+    - {name: Shao-Hua Sun, advising: true, url: "https://shaohua0116.github.io/"}
   venue: Under review
   media:
     video: assets/tsaf_teaser.mp4
