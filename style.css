@@ -216,41 +216,32 @@ strong {
 /* ============================================
    Research Interests
    ============================================ */
-.interest-grid {
+/* Accent rule on each item. Two interests sit side by side; any other number stacks. */
+.interest-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: var(--space-lg);
 }
 
-.interest-card {
-  background: var(--bg-secondary);
-  border: 1px solid var(--border-card);
-  border-radius: var(--radius-sm);
-  padding: var(--space-lg);
-  transition: box-shadow var(--transition-base), transform var(--transition-base);
-}
-
-.interest-card:hover {
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
-  transform: translateY(-2px);
-}
-
-.interest-card-icon {
-  font-size: var(--font-size-2xl);
-  display: block;
-  margin-bottom: var(--space-sm);
-}
-
-.interest-card h3 {
+.interest-item h3 {
   font-size: var(--font-size-lg);
   font-weight: 600;
+  color: var(--text-primary);
   margin-bottom: var(--space-xs);
 }
 
-.interest-card p {
-  font-size: var(--font-size-sm);
+.interest-item p {
   color: var(--text-secondary);
   line-height: 1.6;
+}
+
+.interest-item {
+  border-left: 3px solid var(--accent);
+  padding-left: var(--space-md);
+}
+
+.interest-list--cols {
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
 }
 
 /* ============================================
@@ -344,9 +335,10 @@ strong {
     height: 10rem;
   }
 
-  .interest-grid {
+  .interest-list--cols {
     grid-template-columns: 1fr;
   }
+
 
   .pub {
     flex-direction: column;

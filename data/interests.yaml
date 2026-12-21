@@ -1,10 +1,8 @@
-- icon: 🔬
-  title: Physics-Grounded Robot Learning
+- title: Physics-Grounded Robot Learning
   desc: >-
     Enabling robots to infer latent physical properties through interaction and to leverage
     them for planning and control.
-- icon: 🤖
-  title: Agentic Robotics
+- title: Agentic Robotics
   desc: >-
     Building LLM/VLM-based agent systems that plan, explore, and write code
     to solve long-horizon robot tasks.

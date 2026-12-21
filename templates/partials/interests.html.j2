@@ -1,10 +1,9 @@
 {% if interests %}
     <section id="research-interests" class="section fade-section">
       <h2 class="section-title">Research Interests</h2>
-      <div class="interest-grid">
+      <div class="interest-list{% if interests|length == 2 %} interest-list--cols{% endif %}">
 {% for i in interests %}
-        <div class="interest-card">
-          <span class="interest-card-icon">{{ i.icon }}</span>
+        <div class="interest-item">
           <h3>{{ i.title }}</h3>
           <p>{{ i.desc }}</p>
         </div>
