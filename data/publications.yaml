@@ -10,12 +10,13 @@
     - {name: Wen-Ai Ho, equal: true}
     - {name: Chen-Yu Lin, me: true, advising: true}
     - {name: Shao-Hua Sun, advising: true, url: "https://shaohua0116.github.io/"}
-  venue: Under review
+  venue: arXiv preprint
   media:
     video: assets/tsaf_real.mp4
     poster: assets/tsaf_real.jpg
   links:
     - {label: project page, url: "https://think-slow-act-fast.github.io/"}
+    - {label: arXiv, url: "https://arxiv.org/abs/2612.32909"}
   summary: >-
     Distills a slow frontier agent, which demonstrates tasks in a reconstructed MuJoCo simulation
     paused while it reasons, into a 30 Hz flow-matching policy for dynamic real-robot manipulation,
