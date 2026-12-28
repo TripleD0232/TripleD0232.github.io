@@ -1,0 +1,24 @@
+{% extends "base.html.j2" %}
+{% block content %}
+    <h1 class="visually-hidden">{{ title }}</h1>
+    <div class="post-list">
+{% for p in posts %}
+      <{% if p.coming_soon %}div class="post-card"{% else %}a class="post-card" href="{{ p.url }}"{% endif %}>
+{% if p.cover_video %}
+        <video class="post-thumb" src="{{ p.cover_video }}" poster="{{ p.cover }}" autoplay muted loop playsinline></video>
+{% elif p.cover %}
+        <img class="post-thumb" src="{{ p.cover }}" alt="" />
+{% elif p.coming_soon %}
+        <span class="post-thumb placeholder">coming soon</span>
+{% elif preview %}
+        <span class="post-thumb placeholder">cover photo</span>
+{% endif %}
+        <span class="post-card-text">
+          <span class="post-card-title">{{ p.title }}</span>
+          <span class="post-date">{{ "Coming soon" if p.coming_soon else p.date_text }}</span>
+          <span class="post-card-summary">{{ p.summary }}</span>
+        </span>
+      </{{ "div" if p.coming_soon else "a" }}>
+{% endfor %}
+    </div>
+{% endblock %}

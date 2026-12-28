@@ -1,0 +1,30 @@
+{% if projects %}
+    <section id="projects" class="section fade-section">
+      <h2 class="section-title">Projects</h2>
+{% for pr in projects %}
+      <div class="pub">
+        <div class="pub-media">
+{% if pr.media and pr.media.video %}
+          <video src="{{ pr.media.video }}"{% if pr.media.poster %} poster="{{ pr.media.poster }}"{% endif %} autoplay muted loop playsinline></video>
+{% elif pr.media and pr.media.image %}
+          <img src="{{ pr.media.image }}" alt="{{ pr.title }}" />
+{% elif preview %}
+          <span class="placeholder">photo or video</span>
+{% endif %}
+        </div>
+        <div class="pub-info">
+{% if pr.url %}
+          <a class="pub-title" href="{{ pr.url }}">{{ pr.title }}</a>
+{% else %}
+          <span class="pub-title">{{ pr.title }}</span>
+{% endif %}
+          <p class="pub-venue">{{ pr.venue }}</p>
+          <p class="pub-summary">{{ pr.summary }}</p>
+{% if pr.post_url %}
+          <p class="pub-links"><a href="{{ pr.post_url }}">blog post</a></p>
+{% endif %}
+        </div>
+      </div>
+{% endfor %}
+    </section>
+{% endif %}

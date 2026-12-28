@@ -1,0 +1,10 @@
+# Newest first. `post` is a blog post's file name without .md: the title then links to that post.
+# `url` (optional) links elsewhere instead. `media` works as in publications.yaml.
+# `draft: true` shows the entry only in the preview build.
+- title: TRC Hackathon 2026
+  post: trc-hackathon
+  venue: Runner-up and ITRI Special Award · Taiwan Robotics Conference (TRC) Hackathon 2026 · Team NTU RLL
+  media:
+    video: assets/blog/trc-hackathon/run-small.mp4
+    poster: assets/blog/trc-hackathon/run.jpg
+  summary: A low-cost mobile manipulator that learns from real and synthetic data.

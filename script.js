@@ -60,3 +60,19 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+/**
+ * Banner: invisible at the top of the page, frosted once scrolled. On About, the name on the left
+ * shows only after the big one has scrolled away.
+ */
+document.addEventListener('DOMContentLoaded', () => {
+  const nav = document.querySelector('.site-nav');
+  const name = document.querySelector('.intro .name');
+  if (!nav) return;
+  const update = () => {
+    nav.classList.toggle('lifted', window.scrollY > 8);
+    if (name) nav.classList.toggle('scrolled', name.getBoundingClientRect().bottom < nav.offsetHeight);
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+});

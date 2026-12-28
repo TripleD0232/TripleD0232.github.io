@@ -1,0 +1,20 @@
+# The "More" page. `draft: true` keeps it out of the real build and the banner.
+# Each section: title, text (list of paragraphs, HTML allowed), photos (list of src + caption).
+sections:
+  - title: Hobbies
+    text:
+      - >-
+        My favorite franchise is Pokémon. I play both the video games and the trading card game, and my favorites are
+        <a href="https://bulbapedia.bulbagarden.net/wiki/Mudkip_(Pok%C3%A9mon)">Mudkip</a>,
+        <a href="https://bulbapedia.bulbagarden.net/wiki/Piplup_(Pok%C3%A9mon)">Piplup</a> and
+        <a href="https://bulbapedia.bulbagarden.net/wiki/Oshawott_(Pok%C3%A9mon)">Oshawott</a>.
+        (Yes, all three are Water-type starters.)
+      - I also enjoy drawing and photography, though I don't have much time for either these days.
+  - title: What is “TripleD”?
+    text:
+      - Nothing to do with 3D, I promise.
+      - <strong><span lang="nan">山豬</span> (<em lang="nan-Latn">suann-ti</em>) → 三 (<em>sān</em>) D → TripleD</strong>
+      - >-
+        It started with my childhood nickname, <a href="https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=%E5%B1%B1%E8%B1%AC"><span lang="nan">山豬</span></a>, which means “wild boar” in Taiwanese. Say it quickly and
+        it sounds like 三D, where 三 is “three” in Mandarin. Three D's make a TripleD.
+      - You're now one of the few people who know there's a boar behind my GitHub account.

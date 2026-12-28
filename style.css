@@ -55,6 +55,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;   /* keep section titles clear of the banner */
   font-size: 15px;
 }
 
@@ -481,10 +482,7 @@ strong {
 }
 
 .theme-toggle {
-  position: absolute;   /* stays at the top of the page and scrolls away with it */
-  top: var(--space-md);
-  right: var(--space-md);
-  z-index: 10;
+  flex: none;
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 50%;
@@ -527,3 +525,221 @@ body {
   transition: background-color var(--transition-base), color var(--transition-base);
 }
 
+
+/* ============================================
+   Banner
+   Sticky. On About, the name appears once the big one has scrolled away.
+   ============================================ */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid transparent;
+  transition: background-color var(--transition-base), border-color var(--transition-base);
+}
+
+/* Invisible at the top of the page, light frost once scrolled (class set in script.js) */
+.site-nav.lifted {
+  background: color-mix(in srgb, var(--bg-primary) 70%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom-color: var(--border-subtle);
+}
+
+.site-nav-inner {
+  height: 3.5rem;
+  padding: 0 var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.nav-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  transition: opacity var(--transition-base), color var(--transition-fast);
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--space-lg);
+  margin-left: auto;
+}
+
+.nav-links a {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.2rem 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  border-bottom: 0;
+}
+
+/* Reserve the bold width so the items never shift when the current page changes */
+.nav-links a::before {
+  content: attr(data-label);
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-weight: 600;
+}
+
+.nav-links a:hover { color: var(--accent); }
+
+.nav-links a[aria-current] {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* The underline slides here from the previously selected item (script in partials/nav.html.j2) */
+.nav-mark {
+  transform-origin: left;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--accent);
+}
+
+.nav-name + .theme-toggle { margin-left: auto; }   /* banner without links */
+
+.site-nav[data-page="about"]:not(.scrolled) .nav-name {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ============================================
+   Blog, posts and More
+   ============================================ */
+.page-title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-3xl);
+  line-height: 1.3;
+  margin-bottom: var(--space-xl);
+}
+
+.post-list {
+  display: grid;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-3xl);
+}
+
+.post-card {
+  display: flex;
+  gap: var(--space-lg);
+  color: inherit;
+  border: 0;
+}
+
+.post-card:hover { color: inherit; }
+a.post-card:hover .post-card-title { color: var(--accent); }
+
+.post-thumb {
+  flex: 0 0 15rem;
+  width: 15rem;
+  aspect-ratio: 16 / 9;
+  align-self: flex-start;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+.post-card-text > span { display: block; }
+
+.post-card-title {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  line-height: 1.4;
+  transition: color var(--transition-fast);
+}
+
+.post-date {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.post-card-summary { color: var(--text-secondary); margin-top: var(--space-xs); }
+
+.post {
+  max-width: 44rem;
+  margin: 0 auto var(--space-3xl);
+}
+
+.post .page-title { margin-bottom: var(--space-sm); }
+.post-body { margin: var(--space-xl) 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.15rem; }
+.post-body figcaption { font-family: var(--font-sans); }
+.post figcaption { text-align: center; }
+.post-body > * + * { margin-top: 1.25rem; }
+.post-body h2 { font-family: var(--font-heading); font-size: var(--font-size-2xl); line-height: 1.35; margin-top: var(--space-2xl); }
+.post-body h3 { font-size: var(--font-size-lg); margin-top: var(--space-xl); }
+.post-body ul, .post-body ol { padding-left: 1.5rem; }
+.post-body blockquote { padding-left: var(--space-md); border-left: 3px solid var(--accent); color: var(--text-secondary); }
+.post-body p a { border-bottom-color: currentColor; }
+.post-body img, .post-body video { width: 100%; border-radius: var(--radius-sm); display: block; }
+.post-body figure, .post-hero { margin: var(--space-xl) 0; }
+.post-hero video { width: 100%; border-radius: var(--radius-sm); display: block; }
+.post-body img { max-height: 45rem; object-fit: cover; }
+
+figcaption {
+  margin-top: var(--space-sm);
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.more-text { max-width: 44rem; color: var(--text-secondary); }
+.more-text + .more-text { margin-top: var(--space-md); }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--space-lg);
+}
+
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+/* Stand-in for missing media in the preview build */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-secondary);
+  border: 1px dashed var(--border-card);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+@media (max-width: 40em) {
+  .site-nav-inner { gap: var(--space-md); padding: 0 var(--space-md); }
+  .nav-links { gap: var(--space-md); }
+  .post-card { flex-direction: column; gap: var(--space-md); }
+  .post-thumb { flex-basis: auto; width: 100%; }
+}
+
+/* The main video of a post is wider than its text */
+@media (min-width: 64em) {
+  .post-hero { margin-left: -8.5rem; margin-right: -8.5rem; }
+}
+
+/* Page headings kept for screen readers and search engines; the banner already shows them */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

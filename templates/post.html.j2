@@ -1,0 +1,17 @@
+{% extends "base.html.j2" %}
+{% block content %}
+    <article class="post">
+      <h1 class="page-title">{{ post.title }}</h1>
+      <p class="post-date">{{ post.date_text }}{% if post.coauthors %} · with {{ post.coauthors }}{% endif %}</p>
+{% if post.hero %}
+      <figure class="post-hero">
+        <video src="{{ post.hero }}" poster="{{ post.cover }}" autoplay muted loop playsinline controls></video>
+        <figcaption>{{ post.hero_caption }}</figcaption>
+      </figure>
+{% endif %}
+      <div class="post-body">
+{{ post.html }}
+      </div>
+      <p class="post-back"><a href="/blog/">← All posts</a></p>
+    </article>
+{% endblock %}
