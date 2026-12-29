@@ -23,6 +23,7 @@ from jinja2 import Environment, FileSystemLoader
 ROOT = Path(__file__).resolve().parent
 BLOG_TITLE = "Blog"
 MORE_TITLE = "More"
+SITE_URL = "https://tripled0232.github.io"
 
 
 def figure(match):
@@ -93,10 +94,10 @@ def main():
         (out / "assets").symlink_to(ROOT / "assets")
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), trim_blocks=True, lstrip_blocks=True)
-    shared = dict(data, posts=posts, nav=nav, preview=preview, year=datetime.date.today().year)
+    shared = dict(data, posts=posts, nav=nav, preview=preview, site_url=SITE_URL, year=datetime.date.today().year)
 
     def write(target, template, **context):
-        html = env.get_template(template).render(**shared, **context)
+        html = env.get_template(template).render(**shared, **context, path="/" + target.removesuffix("index.html"))
         # Open external links in a new tab.
         html = re.sub(r'<a href="(https?://[^"]+)"(?![^>]*target=)', r'<a href="\1" target="_blank" rel="noopener"', html)
         # Cache-busting: add a content hash to the CSS/JS links so browsers never mix a new page with an old file.

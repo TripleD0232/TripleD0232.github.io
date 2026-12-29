@@ -3,6 +3,8 @@ title: Two Weeks with a Robot Arm on Wheels
 date: 2026-12-28
 summary: How five of us taught a small open-source robot to tidy a tabletop at the TRC Hackathon 2026, with help from simulation and generated video.
 cover: /assets/blog/trc-hackathon/run.jpg
+share_image: /assets/blog/trc-hackathon/share.jpg
+share_alt: Our robot arm on wheels in the contest booth
 cover_video: /assets/blog/trc-hackathon/run-small.mp4
 hero: /assets/blog/trc-hackathon/run.mp4
 hero_caption: A full autonomous run at our contest booth, sped up 10×.
@@ -27,7 +29,7 @@ Mobility makes this harder. Whenever the base stops somewhere new, the camera vi
 
 - **Base:** [LeKiwi](https://github.com/SIGRobotics-UIUC/LeKiwi), an open-source base with three omni wheels
 - **Arm:** [SO-101](https://github.com/TheRobotStudio/SO-ARM100), the arm shared by every team
-- **Gripper:** ParaFlex, a soft gripper that bends around objects
+- **Gripper:** [ParaFlex](https://github.com/FrederikHasecke/paraflex-gripper), a soft gripper that bends around objects
 - **Cameras:** two RGB cameras, on the base and the wrist, with no depth sensor
 - **Software:** [LeRobot](https://github.com/huggingface/lerobot) for recording and training
 
